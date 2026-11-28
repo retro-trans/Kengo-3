@@ -1,0 +1,17 @@
+# Kengo 3 English translation
+
+An English translation patch for the original Japanese PlayStation 2 release of **Kengo 3** (SLPM-65700).
+
+[Download v0.8.0](https://github.com/retro-trans/Kengo-3/releases/tag/v0.8.0) · [Report an issue](https://github.com/retro-trans/Kengo-3/issues/new)
+
+## Apply the patch
+
+Use DeltaPatcher or xdelta3 with your own unpacked Japanese ISO. The release includes exact checksums and command-line instructions.
+
+Boot the patched game fresh and load an in-game memory-card save. Emulator save states can carry text and code from a previous build.
+
+## Translation status
+
+The patch covers indexed ordinary Story dialogue, choices and speaker labels, plus menus, form and combat labels, the English title and selected graphics and captions. Some alternate text paths, names, scenery captions and display cases still need work. This release passed offline validation. A full playthrough and physical PS2 testing remain pending.
+
+The translation was drafted with language models and edited for accuracy, consistency and fit. This repository hosts release documentation, patch files and issue reporting.
