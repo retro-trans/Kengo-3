@@ -1,5 +1,7 @@
 # Kengo 3 English translation
 
+![Kengo 3 English translation patch for PlayStation 2](docs/social-preview.jpg)
+
 An English translation patch for the original Japanese PlayStation 2 release of **Kengo 3** (SLPM-65700).
 
 [Download v0.8.0](https://github.com/retro-trans/Kengo-3/releases/tag/v0.8.0) · [Report an issue](https://github.com/retro-trans/Kengo-3/issues/new)
