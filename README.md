@@ -6,11 +6,11 @@ Japanese PS2 front cover by Genki. [Cover scan](https://bdjogos.com.br/jogo.php?
 
 An English translation patch for the original Japanese PlayStation 2 release of **Kengo 3** (SLPM-65700).
 
-[Download v0.8.0](https://github.com/retro-trans/Kengo-3/releases/tag/v0.8.0) · [Report an issue](https://github.com/retro-trans/Kengo-3/issues/new)
+[Download the latest release](https://github.com/retro-trans/Kengo-3/releases/latest) · [Report an issue](https://github.com/retro-trans/Kengo-3/issues/new)
 
 ## Apply the patch
 
-Use DeltaPatcher or xdelta3 with your own unpacked Japanese ISO. The release includes exact checksums and command-line instructions.
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), open **Automatic**, refresh the catalog, and select your original Japanese ISO. You can also use DeltaPatcher or xdelta3. Each release includes the patch, checksums, and instructions.
 
 Boot the patched game fresh and load an in-game memory-card save. Emulator save states can carry text and code from a previous build.
 
